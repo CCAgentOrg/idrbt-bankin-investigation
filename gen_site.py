@@ -775,6 +775,7 @@ footer{padding:32px 0;text-align:center;color:#bbb;font-size:.75rem}
 
 <footer class="container">
 <p data-i18n="footer">Published under responsible disclosure principles. © June 2026. Report by Srikanth L, CashlessConsumer.</p>
+<p style="margin-top:8px;font-size:.78rem;color:#888;">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </footer>
 
 <script>
@@ -798,6 +799,7 @@ function setLang(code) {
   }
 }
 </script>
+<script data-goatcounter="https://ocitwo.hen-economy.ts.net/bankinreport/count" async src="https://ocitwo.hen-economy.ts.net/bankinreport/count.js"></script>
 </body>
 </html>"""
 

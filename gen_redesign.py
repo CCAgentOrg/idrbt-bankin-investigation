@@ -262,10 +262,12 @@ h3{font:.92rem/1.3;font-weight:600;margin:18px 0 7px;color:#333}
 <footer class="report-footer">
 <span>© July 2026 · CashlessConsumer</span>
 <a href="https://github.com/CCAgentOrg/idrbt-bankin-investigation">Source on GitHub</a>
+<p style="margin-top:8px;font-size:.78rem;color:#888;">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </footer>
 
 {{TRANSLATION_SCRIPT}}
 
+<script data-goatcounter="https://ocitwo.hen-economy.ts.net/bankinreport/count" async src="https://ocitwo.hen-economy.ts.net/bankinreport/count.js"></script>
 </body>
 </html>
 """
