@@ -267,7 +267,7 @@ h3{font:.92rem/1.3;font-weight:600;margin:18px 0 7px;color:#333}
 
 {{TRANSLATION_SCRIPT}}
 
-<script data-goatcounter="https://ocitwo.hen-economy.ts.net/bankinreport/count" async src="https://ocitwo.hen-economy.ts.net/bankinreport/count.js"></script>
+<script data-goatcounter="https://stats.cashlessconsumer.in/bankinreport/count" async src="https://stats.cashlessconsumer.in/bankinreport/count.js"></script>
 </body>
 </html>
 """

@@ -799,7 +799,7 @@ function setLang(code) {
   }
 }
 </script>
-<script data-goatcounter="https://ocitwo.hen-economy.ts.net/bankinreport/count" async src="https://ocitwo.hen-economy.ts.net/bankinreport/count.js"></script>
+<script data-goatcounter="https://stats.cashlessconsumer.in/bankinreport/count" async src="https://stats.cashlessconsumer.in/bankinreport/count.js"></script>
 </body>
 </html>"""
 
